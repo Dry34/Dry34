@@ -19,15 +19,15 @@
 <rect x="24" y="52" width="752" height="10" rx="5" fill="#2a211a"/>
 <clipPath id="barFill"><rect class="fill" x="24" y="52" width="752" height="10" style="animation-delay: .2s"/></clipPath>
 <g clip-path="url(#barClip)"><g clip-path="url(#barFill)">
-<rect x="24.00" y="52" width="357.91" height="10" fill="#3178c6"/>
-<rect x="381.41" y="52" width="123.63" height="10" fill="#3572A5"/>
-<rect x="504.54" y="52" width="94.94" height="10" fill="#f34b7d"/>
-<rect x="598.98" y="52" width="41.06" height="10" fill="#00B4AB"/>
-<rect x="639.55" y="52" width="40.12" height="10" fill="#f1e05a"/>
-<rect x="679.17" y="52" width="33.07" height="10" fill="#555555"/>
-<rect x="711.74" y="52" width="21.48" height="10" fill="#e34c26"/>
-<rect x="732.73" y="52" width="20.48" height="10" fill="#663399"/>
-<rect x="752.71" y="52" width="23.79" height="10" fill="#b09a87"/>
+<rect x="24.00" y="52" width="358.22" height="10" fill="#3178c6"/>
+<rect x="381.72" y="52" width="123.51" height="10" fill="#3572A5"/>
+<rect x="504.73" y="52" width="94.86" height="10" fill="#f34b7d"/>
+<rect x="599.09" y="52" width="41.03" height="10" fill="#00B4AB"/>
+<rect x="639.62" y="52" width="40.09" height="10" fill="#f1e05a"/>
+<rect x="679.20" y="52" width="33.05" height="10" fill="#555555"/>
+<rect x="711.75" y="52" width="21.47" height="10" fill="#e34c26"/>
+<rect x="732.71" y="52" width="20.51" height="10" fill="#663399"/>
+<rect x="752.73" y="52" width="23.77" height="10" fill="#b09a87"/>
 </g></g>
 <g class="fade" style="animation-delay: 0.50s">
 <circle cx="29.0" cy="88" r="5" fill="#3178c6"/>
@@ -80,7 +80,7 @@
 <text x="362.1" y="387.4">9</text>
 </g>
 <text x="367.4" y="91.0">.</text>
-<g style="--y: -234.0px; transform: translateY(var(--y)); animation: roll 12s 0.94s infinite backwards">
+<g style="--y: -249.6px; transform: translateY(var(--y)); animation: roll 12s 0.94s infinite backwards">
 <text x="372.8" y="91.0">0</text>
 <text x="372.8" y="106.6">1</text>
 <text x="372.8" y="122.2">2</text>
@@ -182,7 +182,7 @@
 <text x="772.3" y="91.0">%</text>
 </g>
 <rect x="416.0" y="101" width="360.0" height="4" rx="2" fill="#2a211a"/>
-<rect x="416.0" y="101" width="124.0" height="4" rx="2" fill="#3572A5" class="grow" style="animation-delay: 0.80s"/>
+<rect x="416.0" y="101" width="123.8" height="4" rx="2" fill="#3572A5" class="grow" style="animation-delay: 0.80s"/>
 <g class="fade" style="animation-delay: 0.70s">
 <circle cx="29.0" cy="128" r="5" fill="#f34b7d"/>
 <text x="42.0" y="132" font-size="13" font-weight="600" fill="#f2e6da">C++</text>
@@ -234,7 +234,7 @@
 <text x="362.1" y="427.4">9</text>
 </g>
 <text x="367.4" y="131.0">.</text>
-<g style="--y: -249.6px; transform: translateY(var(--y)); animation: roll 12s 1.14s infinite backwards">
+<g style="--y: -234.0px; transform: translateY(var(--y)); animation: roll 12s 1.14s infinite backwards">
 <text x="372.8" y="131.0">0</text>
 <text x="372.8" y="146.6">1</text>
 <text x="372.8" y="162.2">2</text>
@@ -259,7 +259,7 @@
 <text x="380.3" y="131.0">%</text>
 </g>
 <rect x="24.0" y="141" width="360.0" height="4" rx="2" fill="#2a211a"/>
-<rect x="24.0" y="141" width="95.1" height="4" rx="2" fill="#f34b7d" class="grow" style="animation-delay: 0.90s"/>
+<rect x="24.0" y="141" width="95.0" height="4" rx="2" fill="#f34b7d" class="grow" style="animation-delay: 0.90s"/>
 <g class="fade" style="animation-delay: 0.80s">
 <circle cx="421.0" cy="128" r="5" fill="#00B4AB"/>
 <text x="434.0" y="132" font-size="13" font-weight="600" fill="#f2e6da">Dart</text>
@@ -314,7 +314,7 @@
 <text x="772.3" y="131.0">%</text>
 </g>
 <rect x="416.0" y="141" width="360.0" height="4" rx="2" fill="#2a211a"/>
-<rect x="416.0" y="141" width="40.9" height="4" rx="2" fill="#00B4AB" class="grow" style="animation-delay: 1.00s"/>
+<rect x="416.0" y="141" width="40.8" height="4" rx="2" fill="#00B4AB" class="grow" style="animation-delay: 1.00s"/>
 <g class="fade" style="animation-delay: 0.90s">
 <circle cx="29.0" cy="168" r="5" fill="#f1e05a"/>
 <text x="42.0" y="172" font-size="13" font-weight="600" fill="#f2e6da">JavaScript</text>
@@ -369,7 +369,7 @@
 <text x="380.3" y="171.0">%</text>
 </g>
 <rect x="24.0" y="181" width="360.0" height="4" rx="2" fill="#2a211a"/>
-<rect x="24.0" y="181" width="39.9" height="4" rx="2" fill="#f1e05a" class="grow" style="animation-delay: 1.10s"/>
+<rect x="24.0" y="181" width="39.8" height="4" rx="2" fill="#f1e05a" class="grow" style="animation-delay: 1.10s"/>
 <g class="fade" style="animation-delay: 1.00s">
 <circle cx="421.0" cy="168" r="5" fill="#555555"/>
 <text x="434.0" y="172" font-size="13" font-weight="600" fill="#f2e6da">C</text>
@@ -589,5 +589,5 @@
 <text x="380.3" y="251.0">%</text>
 </g>
 <rect x="24.0" y="261" width="360.0" height="4" rx="2" fill="#2a211a"/>
-<rect x="24.0" y="261" width="23.5" height="4" rx="2" fill="#b09a87" class="grow" style="animation-delay: 1.50s"/>
+<rect x="24.0" y="261" width="23.4" height="4" rx="2" fill="#b09a87" class="grow" style="animation-delay: 1.50s"/>
 </svg>
